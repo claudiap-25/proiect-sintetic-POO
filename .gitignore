@@ -1,0 +1,16 @@
+# Build
+/build/
+*.o
+*.obj
+*.exe
+*.out
+compile_commands.json
+
+# IDE
+.vscode/
+.idea/
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
