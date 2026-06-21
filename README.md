@@ -6,4 +6,4 @@ pe venit, CAM), scrisă în C++ cu principii de Programare Orientată pe Obiect.
 Proiect academic — materia Programare Orientată pe Obiect.
 
 ## Status
-În dezvoltare.
+În dezvoltare activă.
