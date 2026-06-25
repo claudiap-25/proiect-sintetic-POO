@@ -13,6 +13,8 @@ class CalculatorContributii {
     std::vector<std::unique_ptr<Contributie>> contributii_;
 public:
     CalculatorContributii();
+    // Permite adăugarea de contribuții suplimentare (extensibilitate).
+    void adauga(std::unique_ptr<Contributie> contributie);
     FluturasSalariu calculeaza(const Angajat& angajat) const;
 };
 
