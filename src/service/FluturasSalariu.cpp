@@ -13,6 +13,7 @@ void FluturasSalariu::adaugaLinie(const std::string& nume, double procent, doubl
 }
 
 void FluturasSalariu::afiseaza() const {
+    // Afișează fluturașul formatat pentru consolă.
     std::cout << "==== Fluturas: " << numeAngajat_ << " ====\n";
     std::cout << std::fixed << std::setprecision(2);
     std::cout << "Salariu brut: " << salariuBrut_ << " lei\n";
