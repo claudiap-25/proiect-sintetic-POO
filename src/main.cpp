@@ -7,7 +7,9 @@
 using namespace contrib;
 
 int main() {
-    std::cout << "=== contrib-calc: demo calcul contributii ===\n\n";
+    std::cout << "===========================================\n";
+    std::cout << "   contrib-calc: demo calcul contributii   \n";
+    std::cout << "===========================================\n\n";
 
     std::vector<Angajat> angajati;
     angajati.emplace_back("Ionescu Maria", 5000.0, 1);
@@ -18,7 +20,7 @@ int main() {
     for (const auto& angajat : angajati) {
         FluturasSalariu fluturas = calculator.calculeaza(angajat);
         fluturas.afiseaza();
-        std::cout << "\n";
+        std::cout << "-------------------------------------------\n";
     }
 
     return 0;
